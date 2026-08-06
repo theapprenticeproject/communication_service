@@ -1,0 +1,49 @@
+SHEET: 0. Message Guidelines
+   {'TAP — PI Team WA Message Creation Guidelines': nan}
+   {'TAP — PI Team WA Message Creation Guidelines': 'Category'}
+   {'TAP — PI Team WA Message Creation Guidelines': 'Tonality'}
+   {'TAP — PI Team WA Message Creation Guidelines': 'Emojis'}
+   {'TAP — PI Team WA Message Creation Guidelines': 'Addressing'}
+   {'TAP — PI Team WA Message Creation Guidelines': 'Formatting'}
+   {'TAP — PI Team WA Message Creation Guidelines': 'Hinglish Usage'}
+   {'TAP — PI Team WA Message Creation Guidelines': 'Message Length'}
+   {'TAP — PI Team WA Message Creation Guidelines': 'CTA Design'}
+   {'TAP — PI Team WA Message Creation Guidelines': 'Sender / Signature'}
+   {'TAP — PI Team WA Message Creation Guidelines': 'Escalation Tone Shift'}
+   {'TAP — PI Team WA Message Creation Guidelines': 'Things to Avoid'}
+SHEET: 1. Onboarding Sequence
+   {}
+   {'TAP — Teacher Onboarding WA Message Sequence (PI Team)': '#'}
+   {'TAP — Teacher Onboarding WA Message Sequence (PI Team)': 1}
+   {'TAP — Teacher Onboarding WA Message Sequence (PI Team)': 2}
+   {'TAP — Teacher Onboarding WA Message Sequence (PI Team)': '2a'}
+   {'TAP — Teacher Onboarding WA Message Sequence (PI Team)': '2b'}
+   {'TAP — Teacher Onboarding WA Message Sequence (PI Team)': 3}
+   {}
+   {'TAP — Teacher Onboarding WA Message Sequence (PI Team)': 4}
+   {}
+   {'TAP — Teacher Onboarding WA Message Sequence (PI Team)': 5}
+   {'TAP — Teacher Onboarding WA Message Sequence (PI Team)': '5b'}
+   {'TAP — Teacher Onboarding WA Message Sequence (PI Team)': 6}
+SHEET: 2. Escalation - Registration
+   {'Teacher Escalation Matrix — Registration Track': nan}
+   {'Teacher Escalation Matrix — Registration Track': 'Week'}
+   {'Teacher Escalation Matrix — Registration Track': 'Week 3'}
+   {'Teacher Escalation Matrix — Registration Track': 'Week 5'}
+   {'Teacher Escalation Matrix — Registration Track': 'Week 7'}
+SHEET: 3. Escalation - Activity
+   {'Activity-Sharing Escalation Matrix — Post-Registration / Engagement Phase': nan}
+   {'Activity-Sharing Escalation Matrix — Post-Registration / Engagement Phase': 'Week'}
+   {'Activity-Sharing Escalation Matrix — Post-Registration / Engagement Phase': 'Week 3'}
+   {'Activity-Sharing Escalation Matrix — Post-Registration / Engagement Phase': 'Week 5'}
+   {'Activity-Sharing Escalation Matrix — Post-Registration / Engagement Phase': 'Week 7'}
+SHEET: 4. Design Logic & Notes
+   {'Design Logic Behind This Message Set': nan}
+   {'Design Logic Behind This Message Set': 'Escalation = shrinking ask, not rising pressure'}
+   {'Design Logic Behind This Message Set': 'Channel shifts before tone hardens'}
+   {'Design Logic Behind This Message Set': 'Hinglish is load-bearing but sparse'}
+   {'Design Logic Behind This Message Set': 'Named vs. broadcast sending'}
+   {'Design Logic Behind This Message Set': 'Identity + scarcity seeding'}
+   {'Design Logic Behind This Message Set': 'Recognition uses local proximity, not global leaderboards'}
+   {'Design Logic Behind This Message Set': 'Known research gap — flag for PI teams'}
+   {'Design Logic Behind This Message Set': 'Known research gap — Hinglish ratio'}

@@ -1,0 +1,107 @@
+=== 1. Onboarding Sequence ===
+----------------
+#: 1
+Message Purpose: 'Welcome message'
+Journey Stage: 'Stage 3 — Teacher Induction'
+Send Timing: 'Day 0'
+Sender: 'PI (named)'
+Message Copy (WA group) - English: "Hi Teachers! 👋 I'm *[PI Name]*, your TAP point of contact for *[District/Block]*\nThis group is where I'll share everything you need for TAP — one message a week, bas itna hi 😊\nAnything unclear, just ask here — I'll reply personally 😇"
+Asset to be added: 'https://drive.google.com/file/d/1W73SyiNBE1q75jLD_q6Brsj3bbS-ekX9/view?usp=drive_link'
+Design Rationale: "Names a real person (not 'TAP Team') early — builds authority + belonging levers that drive compliance. Addresses Journey Stage 3 role-confusion risk from day one. [Style guide: bolded name/district, added closing emoji to every line, removed full stops.]"
+Translation_sheet: 'WA Group Messages (Translations)'
+----------------
+#: 2
+Message Purpose: 'Awareness (short program context)'
+Journey Stage: 'Stage 3 — Teacher Induction'
+Send Timing: 'Day 0 (same session)'
+Sender: 'PI (named)'
+Message Copy (WA group) - English: "TAP in one line: a *free, govt-endorsed program where students build real skills — problem-solving, creativity, confidence — through fun activities*, just *20 minutes* 🎯\nAapko extra kuch nahi karna — we handle all the content, you just share it and cheer them on 🙌\nFeel free to tell your class: “We're starting something exciting called TAP — you'll get to be a *genius*, an *artist*, or a *businessman*!” 😊"
+Asset to be added: 'https://drive.google.com/drive/folders/1mSMfUi0TA87w1or8-wEz0XBEZqURrNr0'
+Design Rationale: "Gives T2/T3 teachers a ready-made script for the Stage 6 teacher-to-student handoff. Seeds S3 identity-onboarding language ('genius/artist/businessman') before students see the bot, so it feels familiar at registration. [Style guide: bolded '20 minutes' and identity words, added emoji to line 1 and 2, removed full stops.]"
+----------------
+#: '2a'
+Message Purpose: 'Your role in TAP (all teachers)'
+Journey Stage: 'Stage 3 — Teacher Induction'
+Send Timing: 'Day 0 (right after welcome)'
+Sender: 'PI (named), broadcast'
+Message Copy (WA group) - English: "Before we begin, here's your role in TAP in *2 minutes* 🎬\nWatch the quick Teacher Playbook here: <Link>\nSpoiler: you don't need to teach any new content 😊\nJust *share*, *remind*, and *celebrate* your students — we handle the rest 🙌"
+Asset to be added: 'https://drive.google.com/drive/folders/1_LzEDhLkfscruMihoOXUEZCIdOy9EjHq?usp=drive_link'
+Design Rationale: "Maps to the framework's 'What's my role' 60s-video intervention for T2 (Willing But Lost) — clarifies scope (Dos/Don'ts) before any ask lands, removing role confusion at the source rather than after it sets in. Placed right after Welcome so role clarity comes before the CTA, matching the Journey Map's cross-cutting insight that role clarity is the biggest systemic gap for teachers. Bolds the three verbs that define the whole role."
+----------------
+#: '2b'
+Message Purpose: 'Your role as Nodal Teacher (nodal teachers only)'
+Journey Stage: 'Stage 3 — Teacher Induction'
+Send Timing: 'Day 0 (right after 1a)'
+Sender: 'PI (named), targeted to nodal teachers'
+Message Copy (WA group) - English: "*[Nodal Teacher Name]*, one more thing — you're the *Nodal Teacher* for your school this term 🌟\nThis means you'll also help coordinate TAP across all classes, not just your own 🤝\nHere's your quick role guide: <Link>\nAny questions, I'm right here for you 😇"
+Asset to be added: 'https://drive.google.com/file/d/1i4nMU9kakDggA-PNGgTCZvpmdvCJcITk/view?usp=drive_link'
+Design Rationale: "Sent separately from the general teacher broadcast (1a) so regular classroom teachers aren't confused about a scope that isn't theirs — same role-clarity principle, applied at the school-coordination layer. Named addressing plus a distinct resource frames the nodal role as a recognized, elevated responsibility rather than an added burden, tapping the same belonging/ownership lever used for CPD recognition elsewhere in the sequence."
+----------------
+#: 3
+Message Purpose: 'CTA — forward student registration link + video'
+Journey Stage: 'Stage 6→7 — Student Registration Handoff'
+Send Timing: 'Day 0 (same session)'
+Sender: 'PI (named), forwarded to students'
+Message Copy (WA group) - English: '*[Teacher Name]*, please forward this to your class group today 🙌 \n'
+Design Rationale: "Matches the actual flow — teacher's job is to forward the student registration link + explainer video, not collect a class list. The video removes the low-literacy/no-context blocker at the teacher-to-student handoff, since students haven't met TAP yet and the video does the explaining a teacher would otherwise need to. Deadline framed as 'don't miss your first activity' (opportunity) rather than a hard cutoff (threat) — positive S4 scarcity framing, not guilt. [Style guide: added emoji to every line, bolded action word + deadline, removed full stops.]"
+----------------
+Sender: 'Student Forward'
+Message Copy (WA group) - English: "🎉 Welcome to TAP! Watch this 1-min video to see what TAP is all about: [video link]\n⏱️ Then *register* here — takes *2 minutes*: [student registration link]\n✅ *Register by [date]* so you don't miss your first activity"
+Asset to be added: 'Student registration Video which needs to be forwarded. Select Scratch or BE accordingly\n\nhttps://drive.google.com/file/d/1j3oltL2mZ8cwIEA0CTiwWJlfHldmNnSs/view?usp=drive_link'
+----------------
+#: 4
+Message Purpose: "Reminder — send link + video (with the 'why')"
+Journey Stage: 'Stage 6→7 — Registration Handoff'
+Send Timing: 'Day 1–2'
+Sender: 'PI (broadcast)'
+Message Copy (WA group) - English: 'Hi *[Teacher Name]* 🙏 Reminder — please share this with your class today if not done already\n\n🌟 Why this matters: the sooner students register, the sooner they start earning their TAP points and goodies — \nJust forward this — bus ek hi action, *30 seconds* 🙌'
+Design Rationale: "Repeats the same forwardable content so the teacher has zero new material to parse — reduces cognitive load. The 'why' ties the teacher's own incentive (CPD credit; STiR Education RCT: CPD = 60% higher teacher retention) directly to a timely forward, rather than appealing to the program's importance alone — self-interest framing converts T3 Skeptics faster. [Style guide: added emoji to every line, bolded CPD recognition + effort ('30 seconds'), removed full stops.]"
+----------------
+Sender: 'Student Forward'
+Message Copy (WA group) - English: "⏰ Hello Class this is a *reminder* to complete your *registration* on TAP! \nWatch this 1-min video to see what TAP is all about: [video link]\n⏱️ Then *register* here — takes *2 minutes*: [student registration link]\n✅ *Register by [date]* so you don't miss your first activity"
+----------------
+#: 5
+Message Purpose: 'Reminder to teacher (compelling ask)'
+Journey Stage: 'Stage 6→7 — Student Registration'
+Send Timing: 'Day 3–4'
+Sender: 'PI (named, targeted)'
+Message Copy (WA group) - English: "*[Teacher Name]*, a few students in *[Class]* haven't registered yet — and every day we wait, a bit of that first excitement fades 😊\nCould you share this in your class group today? Bas copy-paste kar dein 👇"
+Design Rationale: "Emotional, not transactional framing ('excitement fades' vs. 'numbers are low') — keeps the ask personal and named rather than a generic status chase. Sets up the ready-to-paste template below so the teacher does zero original writing, which is essential for T4 (Overwhelmed Facilitator). [Style guide: bolded name + class, added closing emoji, removed trailing colon/full stop.]"
+----------------
+#: '5b'
+Message Purpose: 'Template — forwardable to students'
+Journey Stage: 'Stage 6→7 — Student Registration'
+Send Timing: 'Day 3–4 (paired with #5)'
+Sender: 'Teacher, forwarded to students'
+Message Copy (WA group) - English: "🚨 Last call! Only a few days left to register for TAP\n🎬 Watch the video, pick who you want to be — *genius*, *artist*, ya *businessman* — and register here: [link]\nDon't miss your first activity! Register by *[date]* 🎯"
+Design Rationale: "Purpose-built copy-paste template removes any writing burden from the teacher. Uses S4 urgency/scarcity levers ('last call,' 'don't miss') and reuses the identity language ('genius, artist, businessman') seeded in messages 2 and 3, so it feels familiar rather than like a new ask. [Style guide: added emoji to every line, bolded identity words + deadline, removed full stop.]"
+----------------
+#: 6
+Message Purpose: 'Registration number update (with social proof)'
+Journey Stage: 'Stage 7 — Student Registration'
+Send Timing: 'Day 5–7'
+Sender: 'PI (broadcast)'
+Message Copy (WA group) - English: "📊 *[School Name]* registration update — [Date]\n*[X] of [Y]* students registered so far — you're doing great! 👏\nIn *[District]*, you're currently *#[rank] of [N]* schools — [Leading School Name] is leading with *[Z]%* registrations 🏆\nKeep going — let's get *[School Name]* to the top! 💪"
+Design Rationale: "Adds explicit inter-school ranking, not just individual class progress — the 'Inter-school leaderboard' mechanic from the School/HM stakeholder design, using district-level comparison as the social proof lever. Keeps comparison local and specific (same district, named leading school) rather than an abstract benchmark, consistent with the Brazil RCT finding that proximate comparison drives a stronger peer effect than a global leaderboard. [Style guide: bolded school name + all key numbers, already emoji/full-stop compliant.]"
+=== 2. Escalation - Registration ===
+----------------
+Week: 'Week 3'
+Trigger: 'Registration <50% OR no activity forward in 2 weeks'
+Channel / Sender: 'WA group, broadcast (PI voice)'
+Tone: 'Warm check-in, assume good intent'
+Message Copy: "Hi *[Teacher Name]* 🙂 How's TAP going in your class?\nNoticed *[X] students* haven't registered yet — sab theek hai na? 🤔\nAny issue, just tell us — ek baar list bhej dein, we'll take it from there 🙏"
+Design Rationale: "First touch stays a group broadcast — low pressure, no singling out yet. Opens with a question, not a status report, so it doesn't read as a scolding. [Style guide: split into 3 lines/ideas, added emoji to every line, bolded name + number, removed full stops.]"
+----------------
+Week: 'Week 5'
+Trigger: 'Still <50% at week 5, OR no response to week-3 nudge'
+Channel / Sender: 'Direct WA, 1:1 (PI voice, named)'
+Tone: 'Personal, values the teacher'
+Message Copy: "*[Teacher Name]*, we're a bit behind on your class — only *[X] students* registered so far 📋\nYou matter a lot here — without you, TAP simply doesn't reach the kids 💛\nCan we hop on a quick *5-min call* today? 📞\nI'm *[PI name]*, [number] — call anytime that works 🙌"
+Design Rationale: "Shifts from broadcast to named 1:1 — personal asks convert stalled teachers far better than repeated group pings. Anchors on belonging ('you matter'), not compliance. Offers a call since T4 teachers often respond faster to voice than another text. [Style guide: split into 4 lines/ideas, added emoji to every line, bolded name + numbers + call ask, removed full stops.]"
+----------------
+Week: 'Week 7'
+Trigger: 'Still stalled after week-5 call / no response'
+Channel / Sender: 'In-person visit or phone call (PI directly)'
+Tone: 'Present, co-owning the problem'
+Message Copy: "*[Teacher Name]*, I'm *[PI name]* — coming by school today so we can finish registration together 🚶\nJust *15 minutes*, that's it ⏱️\nAap akele nahi hain isme — I'll sit with you and get it done 🙌"
+Design Rationale: 'Final escalation is always human presence, never a third text. Physical/voice presence is the strongest lever once text has failed twice — mirrors why PTM works for parents. Framed as TAP showing up to help, not chasing. [Style guide: split into 3 lines/ideas, added emoji to every line, bolded names + time, removed full stops.]'
